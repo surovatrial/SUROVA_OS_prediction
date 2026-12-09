@@ -1,0 +1,8 @@
+# Patient-level data must never be committed
+surova_dataset.xlsx
+*.xlsx
+!results/*.xlsx
+# Intermediate / temporary files
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
