@@ -1,0 +1,61 @@
+SUROVA_OS_prediction - RESTRICTED RESEARCH-USE LICENCE
+
+Copyright (c) 2026 The authors of the article "Development of Pretreatment
+Machine-Learning Models to Predict Overall Survival in Patients With Advanced
+Epithelial Ovarian Cancer Undergoing Cytoreductive Surgery: An International
+Multicenter Study" (the "Authors"). All rights reserved, except for the limited
+permission expressly granted below.
+
+1. DEFINITIONS
+"Software" means all code, notebooks, trained models, preprocessing objects and
+documentation contained in this repository. "Article" means the publication
+cited above.
+
+2. LIMITED PERMISSION
+Permission is granted, free of charge, to any person to download and run the
+Software, unmodified, solely for (a) peer review of the Article, and (b)
+non-commercial academic verification of the results reported in the Article, in
+a non-clinical setting. No other right is granted.
+
+3. RESTRICTIONS
+Without the prior written permission of the Authors, you may not:
+(a) use the Software, or any output of it, in clinical care or for any decision
+    concerning an individual patient;
+(b) use the Software for any commercial purpose, including in any product or
+    service, or by or on behalf of a for-profit organisation;
+(c) copy, redistribute, publish, sublicense, sell, host or otherwise make the
+    Software available to third parties, other than the viewing and forking
+    functions inherent to the GitHub platform;
+(d) modify, adapt, translate or create derivative works of the Software,
+    including re-training, fine-tuning, distilling or extracting parameters
+    from the trained models;
+(e) use the Software or its outputs to train, validate or develop any other
+    model or tool;
+(f) attempt to identify any individual from the Software or its outputs; or
+(g) remove or alter any copyright, licence or attribution notice.
+
+4. ATTRIBUTION
+Any permitted use that leads to a publication or presentation must cite the
+Article.
+
+5. NO PATIENT DATA
+No patient-level data are included in the Software, and none are licensed here.
+
+6. NO MEDICAL DEVICE; NO CLINICAL USE
+The Software is a research prototype. It has not been externally validated, is
+not a medical device and must not be used for clinical decisions.
+
+7. TERMINATION
+This permission ends automatically if you breach any of its terms. On
+termination you must delete all copies of the Software.
+
+8. DISCLAIMER OF WARRANTY AND LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR ITS USE.
+
+9. PERMISSIONS
+To request permission for any use not granted above, contact:
+Pilar Ordas Cernadas, Clinica Universidad de Navarra, pordascerna@unav.es
