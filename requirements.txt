@@ -1,0 +1,11 @@
+# Environment used for the analysis (Python 3.11.5). Install with: pip install -r requirements.txt
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.9.1
+scikit-survival==0.28.0
+torch==2.15.0   # CPU build (2.15.0+cpu) was used
+pycox==0.3.0
+matplotlib==3.11.2
+openpyxl==3.1.5
+jupyter
