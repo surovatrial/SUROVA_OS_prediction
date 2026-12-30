@@ -1,0 +1,11 @@
+# Patient-level data and patient-level files must never be committed
+surova_dataset.xlsx
+*.npz
+results/
+# Spreadsheets (outputs of the analysis) are not committed, except the training-set variable-selection table
+*.xlsx
+!Feature_selection_training_CV.xlsx
+# Intermediate / temporary files
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
